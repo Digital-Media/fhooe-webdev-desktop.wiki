@@ -17,7 +17,9 @@
 * Have a stable network connection. Softwarepackages are downloaded from the internet
 * VM - Install VMWare Tools - Mount CDROM
 * Press Ctrl - Alt to release the mouse cursor
-* 
+* Install latest updates
+* Remove software not needed für classroom lessons (Games, Libre Office, RhythmBox, Videoplayer)
+* Install Chromium Browser
 
 
 
