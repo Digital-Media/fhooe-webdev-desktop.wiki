@@ -10,6 +10,14 @@
 * Guest OS: Linux - Version: Ubuntu 64-bit - Next
 * Name: fhooe-lubuntu-webdev - Location: <path-to>\Virtual Machines\fhooe-lubuntu-webdev - Next
 * MaxDiscSize: 20 MB - Split into multiple files - Next - Finish
+## Configure Lubuntu
+* Start VMWare Workstation PRO
+* Power on Virtual Maschine: fhooe-lubuntu-webdev
+* Englisch
+* VM - Install VMWare Tools - Mount CDROM
+* Press Ctrl - Alt to release the mouse cursor
+* Click on Start icon - System Tools - QTerminal
+
 
 
 
