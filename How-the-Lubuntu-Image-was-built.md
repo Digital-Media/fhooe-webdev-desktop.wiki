@@ -41,6 +41,9 @@
 * `git clone https://github.com/Digital-Media/fhooe-ubuntu-webdev.git`
 * `cd fhooe-ubuntu-webdev`
 * `chmod a+x fhooe-webdev-installation.sh`
+* Take fourth snapshot
+##
+* `./fhooe-webdev-installation.sh`
 ## Configure Chromium
 * Show bookmarks bar
 ### Add Links to Bookmarkbar 
