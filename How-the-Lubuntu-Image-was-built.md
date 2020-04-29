@@ -6,7 +6,7 @@
 * Restart Host if necessary
 ## Install Lubuntu
 * Start VMWare Workstation PRO: File - New Virtual Maschine - Typical
-* Installer disc image file - Select the downloaded *.iso file: <path-to>/lubuntu-20.04-desktop-amd64.iso - Next
+* Installer disc image file: Select the downloaded <path-to>/lubuntu-20.04-desktop-amd64.iso - Next
 * Guest OS: Linux - Version: Ubuntu 64-bit - Next
 * Name: fhooe-lubuntu-webdev - Location: <path-to>\Virtual Machines\fhooe-lubuntu-webdev - Next
 * MaxDiscSize: 20 MB - Split into multiple files - Next - Finish
