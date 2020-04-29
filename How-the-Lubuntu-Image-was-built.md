@@ -25,6 +25,10 @@
 * Activities: Type: Settings - Region&Language - Manage Installed Languages - Install/Remove Languages - Check German - Apply.
 * Move German to top of selection - Apply
 * Change Format to German, Inputsources to Deutschland, delete Englisch, Restart of Ubuntu will apply Sprache Deutsch (Deutschland)
+## Configure Timezone
+* Aktivitäten: Type: Einstellungen
+* Datum&Uhrzeit - Deactivate Zeitzone automatisch ermitteln
+* Zeitzone für Mitteleuropa auswählen
 * Take second snapshot
 ## Configure Terminal
 * Open Terminal: Einstellungen 
