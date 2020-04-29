@@ -38,6 +38,11 @@
 4. Schwarz auf Hellgelb
 5. Farbpalette: Solarisiert
 * Take third snapshot
+## Configure Screen Resolution 1920x1080 for YouTube Screencasts
+* `xrandr --newmode "1920x1080"  173.00  1920 2048 2248 2576  1080 1083 1088 1120 -hsync +vsync`
+* `xrandr --addmode Virtual1 1920x1080`
+* `xrandr --output Virtual1 --mode 1920x1080`
+* take 4th snapshot
 ## Install Webdevelopment Software
 * Open Terminal
 * `sudo apt install git`
@@ -45,7 +50,7 @@
 * `git clone https://github.com/Digital-Media/fhooe-ubuntu-webdev.git`
 * `cd fhooe-ubuntu-webdev`
 * `chmod a+x fhooe-webdev-installation.sh`
-* Take fourth snapshot
+* Take 5th snapshot
 ##
 * `./fhooe-webdev-installation.sh`
 ## Configure Chromium
