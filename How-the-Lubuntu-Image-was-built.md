@@ -27,12 +27,16 @@
 * GitHub-Link to Digital-Media-Repos
 * Moodle E-Learning Hagenberg
 ## Configure Terminal and Keyboard
-* Open Terminal: Preferences - Theme Variant: Light
-                               Unnamed: Custom Font: Monospace Bold 24
-                                        Colors: uncheck "Use colors from system theme"
-                                                Black on light yellow
-                                                Solarized
-`sudo dpkg-reconfigure keyboard-configuration`
+* Open Terminal: Preferences 
+1. Theme Variant: Light
+2. Unnamed: Custom Font: Monospace Bold 24
+3. Colors: uncheck "Use colors from system theme"
+4. Black on light yellow
+5. Solarized
+* `sudo dpkg-reconfigure keyboard-configuration`
+1. Generic 105-key PC (intl.)
+2. `sudo shutdown -r now`
+*
 
 
 
