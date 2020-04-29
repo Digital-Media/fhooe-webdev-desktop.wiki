@@ -34,6 +34,11 @@
 4. Schwarz auf Hellgelb
 5. Farbpalette: Solarisiert
 * Take third snapshot
+## Install Webdevelopment Software
+* Open Terminal
+* sudo apt install git
+* `cd Downloads`
+* `git clone https://github.com/Digital-Media/fhooe-ubuntu-webdev.git` 
 ## Configure Chromium
 * Show bookmarks bar
 ### Add Links to Bookmarkbar 
