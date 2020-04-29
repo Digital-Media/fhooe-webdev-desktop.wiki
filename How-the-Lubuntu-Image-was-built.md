@@ -15,11 +15,25 @@
 * Power on Virtual Maschine: fhooe-lubuntu-webdev
 * Ubuntu - ubuntu - geheim - geheim
 * Have a stable network connection. Softwarepackages are downloaded from the internet
-* VM - Install VMWare Tools - Mount CDROM
 * Press Ctrl - Alt to release the mouse cursor
 * Install latest updates
 * Remove software not needed für classroom lessons (Games, Libre Office, RhythmBox, Videoplayer)
-* Install Chromium Browser
+* Install Chromium Browser and add Chromium Browser and Terminal to Favorites
+* VM - Install VMWare Tools - are already installed in Ubuntu 20.04
+* Take first snapshot
+## Configure Chromium
+* Show bookmarks bar
+### Add Links to Bookmarkbar 
+* GitHub-Link to Digital-Media-Repos
+* Moodle E-Learning Hagenberg
+## Configure Terminal and Keyboard
+* Open Terminal: Preferences - Theme Variant: Light
+                               Unnamed: Custom Font: Monospace Bold 24
+                                        Colors: uncheck "Use colors from system theme"
+                                                Black on light yellow
+                                                Solarized
+`sudo dpkg-reconfigure keyboard-configuration`
+
 
 
 
