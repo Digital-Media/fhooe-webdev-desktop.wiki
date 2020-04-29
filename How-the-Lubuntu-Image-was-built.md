@@ -21,21 +21,25 @@
 * Install Chromium Browser and add Chromium Browser and Terminal to Favorites
 * VM - Install VMWare Tools - are already installed in Ubuntu 20.04
 * Take first snapshot
+## Changing KeyBoard Layout to German
+* Activities: Type: Settings - Region&Language - Manage Installed Languages - Install/Remove Languages - Check German - Apply.
+* Move German to top of selection - Apply
+* Change Format to German, Inputsources to Deutschland, delete Englisch, Restart of Ubuntu will apply Sprache Deutsch (Deutschland)
+* Take second snapshot
+## Configure Terminal
+* Open Terminal: Einstellungen 
+1. Themenvariante: Hell
+2. Unbenannt: Benutzerdefinierte Schrift: Monospace Bold 24
+3. Farben: uncheck "Farben von System-Schema verwenden"
+4. Schwarz auf Hellgelb
+5. Farbpalette: Solarisiert
+* Take third snapshot
 ## Configure Chromium
 * Show bookmarks bar
 ### Add Links to Bookmarkbar 
 * GitHub-Link to Digital-Media-Repos
 * Moodle E-Learning Hagenberg
-## Configure Terminal and Keyboard
-* Open Terminal: Preferences 
-1. Theme Variant: Light
-2. Unnamed: Custom Font: Monospace Bold 24
-3. Colors: uncheck "Use colors from system theme"
-4. Black on light yellow
-5. Solarized
-* second snapshot
-## Changing KeyBoard Layout to German
-* Application - Settings - Region&Language - Manage Installed Languages - Install/Remove Languages - Check German - Apply
+
 
 
 
