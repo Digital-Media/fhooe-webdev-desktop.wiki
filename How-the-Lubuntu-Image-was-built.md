@@ -35,7 +35,10 @@
 5. Solarized
 * `sudo dpkg-reconfigure keyboard-configuration`
 1. Generic 105-key PC (intl.)
-2. `sudo shutdown -r now`
+2. German
+3. German (no dead keys)
+4. Rest default
+5. `sudo shutdown -r now`
 *
 
 
