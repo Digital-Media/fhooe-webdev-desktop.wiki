@@ -33,12 +33,13 @@
 3. Colors: uncheck "Use colors from system theme"
 4. Black on light yellow
 5. Solarized
+* second snapshot
 * `sudo dpkg-reconfigure keyboard-configuration`
 1. Generic 105-key PC (intl.)
 2. German
 3. German (no dead keys)
 4. Rest default
-5. Ctrl-Alt-F1 : setupcon `sudo shutdown -r now`
+5. Power Off - Restart
 *
 
 
