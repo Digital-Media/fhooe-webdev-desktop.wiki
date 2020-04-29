@@ -38,7 +38,9 @@
 * Open Terminal
 * `sudo apt install git`
 * `cd Downloads`
-* `git clone https://github.com/Digital-Media/fhooe-ubuntu-webdev.git` 
+* `git clone https://github.com/Digital-Media/fhooe-ubuntu-webdev.git`
+* `cd fhooe-ubuntu-webdev`
+* `chmod a+x fhooe-webdev-installation.sh`
 ## Configure Chromium
 * Show bookmarks bar
 ### Add Links to Bookmarkbar 
