@@ -36,7 +36,7 @@
 * Take third snapshot
 ## Install Webdevelopment Software
 * Open Terminal
-* sudo apt install git
+* `sudo apt install git`
 * `cd Downloads`
 * `git clone https://github.com/Digital-Media/fhooe-ubuntu-webdev.git` 
 ## Configure Chromium
