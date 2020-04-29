@@ -38,7 +38,7 @@
 2. German
 3. German (no dead keys)
 4. Rest default
-5. `sudo shutdown -r now`
+5. Ctrl-Alt-F1 : setupcon `sudo shutdown -r now`
 *
 
 
