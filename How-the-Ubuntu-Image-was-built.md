@@ -30,6 +30,8 @@
 * Datum&Uhrzeit - Deactivate Zeitzone automatisch ermitteln
 * Zeitzone für Mitteleuropa auswählen
 * Take second snapshot
+## Lock-Screen inactive
+* Aktivitäten - Einstellungen - Energie - Energie Sparen - Bildschirm abschalten - Nie
 ## Configure Terminal
 * Open Terminal: Einstellungen 
 1. Themenvariante: Hell
