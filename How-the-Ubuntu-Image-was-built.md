@@ -18,7 +18,6 @@
 * Press Ctrl - Alt to release the mouse cursor
 * Install latest updates
 * Remove software not needed für classroom lessons (Games, Libre Office, RhythmBox, Videoplayer)
-* Install Chromium Browser and add Chromium Browser and Terminal to Favorites
 * VM - Install VMWare Tools - are already installed in Ubuntu 20.04
 * Take first snapshot
 ## Changing KeyBoard Layout to German
@@ -40,11 +39,6 @@
 4. Schwarz auf Hellgelb
 5. Farbpalette: Solarisiert
 * Take third snapshot
-## Configure Screen Resolution 1920x1080 for YouTube Screencasts
-* `xrandr --newmode "1920x1080"  173.00  1920 2048 2248 2576  1080 1083 1088 1120 -hsync +vsync`
-* `xrandr --addmode Virtual1 1920x1080`
-* `xrandr --output Virtual1 --mode 1920x1080`
-* take 4th snapshot
 ## Install Webdevelopment Software
 * Open Terminal
 * `sudo apt install git`
@@ -55,11 +49,13 @@
 * Take 5th snapshot
 ##
 * `./fhooe-webdev-installation.sh`
-## Configure Chromium
+## Configure Chrome
 * Show bookmarks bar
 ### Add Links to Bookmarkbar 
 * GitHub-Link to Digital-Media-Repos
 * Moodle E-Learning Hagenberg
+* PHPMyAdmin
+* "start debug" "stop debug" [Jetbrains BookMarklets](https://www.jetbrains.com/phpstorm/marklets/)
 
 
 
