@@ -69,6 +69,7 @@
 * Chrome - Settings - Delete Browser History completly and add https-certificate again
 * Clean Up /var/log *.gz *.1, *.0, *.1.log, ...
 * `history -c; exit;`
+* Empty Trash folder
 
 
 
