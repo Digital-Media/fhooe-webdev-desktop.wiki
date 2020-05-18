@@ -70,6 +70,7 @@
 * Clean Up /var/log *.gz *.1, *.0, *.1.log, ...
 * `history -c; exit;`
 * Empty Trash folder
+* shutdown virtual machine
 
 
 
