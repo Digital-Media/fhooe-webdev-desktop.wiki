@@ -67,11 +67,12 @@
 * "start debug" "stop debug" [Jetbrains BookMarklets](https://www.jetbrains.com/phpstorm/marklets/)
 ### Clean Up
 * Chrome - Settings - Delete Browser History completly and add https-certificate again
+* Follow Steps in (https://thebackroomtech.com/2017/09/11/reduce-size-virtual-machine-disk-vmware-workstation/)
 * Clean Up /var/log *.gz *.1, *.0, *.1.log, ...
 * `history -c; exit;`
 * Empty Trash folder
 * shutdown virtual machine
-* Follow Steps in (https://thebackroomtech.com/2017/09/11/reduce-size-virtual-machine-disk-vmware-workstation/)
+* VMWare Workstation PRO Menue: VM - Settings - Harddisk - Defragment and afterwards Compact
 
 
 
