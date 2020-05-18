@@ -4,13 +4,13 @@
 * [Download Ubuntu Desktop 20.04 (focal fossa)](https://releases.ubuntu.com/20.04/)
 * Start VMWare Workstation PRO: Help - SofwareUpdates - Search for Updates - Install (use enhanced keyboard driver 10 MB)
 * Restart Host if necessary
-## Install Lubuntu
+## Install Ubuntu
 * Start VMWare Workstation PRO: File - New Virtual Maschine - Typical
 * Installer disc image file: Select the downloaded <path-to>/ubuntu-20.04-desktop-amd64.iso - Next
 * Guest OS: Linux - Version: Ubuntu 64-bit - Next
 * Name: fhooe-webdev-desktop - Location: <path-to>\Virtual Machines\fhooe-webdev-desktop - Next
 * MaxDiscSize: 20 MB - Split into multiple files - Next - Finish
-## Configure Lubuntu
+## Configure Ubuntu
 * Start VMWare Workstation PRO
 * Power on Virtual Maschine: fhooe-webdev-desktop
 * Ubuntu - ubuntu - geheim - geheim
@@ -27,7 +27,7 @@
 ## Configure Timezone
 * Aktivitäten: Type: Einstellungen
 * Datum&Uhrzeit - Deactivate Zeitzone automatisch ermitteln
-* Zeitzone für Mitteleuropa auswählen
+* Choose timezone (Zeitzone) Mitteleuropa
 * Take second snapshot
 ## Lock-Screen inactive
 * Aktivitäten - Einstellungen - Energie - Energie Sparen - Bildschirm abschalten - Nie
@@ -39,17 +39,25 @@
 4. Schwarz auf Hellgelb
 5. Farbpalette: Solarisiert
 * Take third snapshot
-## Install Webdevelopment Software
+## Install Webdevelopment Software with installation script
 * Open Terminal
 * `sudo apt install git`
 * `cd Downloads`
-* `git clone https://github.com/Digital-Media/fhooe-ubuntu-webdev.git`
-* `cd fhooe-ubuntu-webdev`
+* `git clone https://github.com/Digital-Media/fhooe-webdev-desktop.git`
+* `cd fhooe-webdev-desktop`
 * `chmod a+x fhooe-webdev-installation.sh`
 * Take 5th snapshot
 ##
 * `./fhooe-webdev-installation.sh`
 * Script uses steps of [Dokumentation for xrandr](https://axebase.net/blog/2011/07/27/hinzufuegen-einer-aufloesung-ueber-cvt-und-xrandr/) to set Screen Resolution
+## Install PHPStorm
+* Use Jebbrains Toolbox to install latest Release
+## Adding to Favorites
+* Terminal
+* Chrome
+* Texteditor
+* Jetbrains-Toolbox
+* PHPStorm
 ## Configure Chrome
 * Show bookmarks bar
 ### Add Links to Bookmarkbar 
