@@ -73,6 +73,7 @@
 * Empty Trash folder
 * shutdown virtual machine
 * VMWare Workstation PRO Menue: VM - Settings - Harddisk - Defragment and afterwards Compact
+* Mange Snapshots: Disable Autoprotect and delete all snapshots except one
 
 
 
