@@ -65,6 +65,9 @@
 * Moodle E-Learning Hagenberg
 * PHPMyAdmin
 * "start debug" "stop debug" [Jetbrains BookMarklets](https://www.jetbrains.com/phpstorm/marklets/)
+### Clean Up
+* Chrome - Settings - Delete Browser History completly and add https-certificate again
+* Clean Up /var/log *.gz *.1, *.0, *.1.log, ... 
 
 
 
