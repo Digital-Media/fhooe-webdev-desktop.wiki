@@ -49,6 +49,7 @@
 * Take 5th snapshot
 ##
 * `./fhooe-webdev-installation.sh`
+* Script uses steps of [Dokumentation for xrandr](https://axebase.net/blog/2011/07/27/hinzufuegen-einer-aufloesung-ueber-cvt-und-xrandr/) to set Screen Resolution
 ## Configure Chrome
 * Show bookmarks bar
 ### Add Links to Bookmarkbar 
