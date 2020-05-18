@@ -8,11 +8,11 @@
 * Start VMWare Workstation PRO: File - New Virtual Maschine - Typical
 * Installer disc image file: Select the downloaded <path-to>/ubuntu-20.04-desktop-amd64.iso - Next
 * Guest OS: Linux - Version: Ubuntu 64-bit - Next
-* Name: fhooe-lubuntu-webdev - Location: <path-to>\Virtual Machines\fhooe-ubuntu-webdev - Next
+* Name: fhooe-webdev-desktop - Location: <path-to>\Virtual Machines\fhooe-webdev-desktop - Next
 * MaxDiscSize: 20 MB - Split into multiple files - Next - Finish
 ## Configure Lubuntu
 * Start VMWare Workstation PRO
-* Power on Virtual Maschine: fhooe-lubuntu-webdev
+* Power on Virtual Maschine: fhooe-webdev-desktop
 * Ubuntu - ubuntu - geheim - geheim
 * Have a stable network connection. Softwarepackages are downloaded from the internet
 * Press Ctrl - Alt to release the mouse cursor
