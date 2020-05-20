@@ -70,13 +70,13 @@
 ### Clean Up
 * Chrome - Settings - Delete Browser History completly and add https-certificate again
 * Follow Steps in (https://thebackroomtech.com/2017/09/11/reduce-size-virtual-machine-disk-vmware-workstation/)
-* Clean Up /var/log *.gz *.1, *.0, *.1.log, ...
-* `history -c; exit;`
+* delete from /var/log: *.gz, *.0, *.1, *.1.log, ...
+* run `history -c; exit;` in Terminal
 * Empty Trash folder
 * shutdown virtual machine
 * VMWare Workstation PRO Menue: VM - Settings - Harddisk - Defragment and afterwards Compact
-* Mange Snapshots: Disable Autoprotect and delete all snapshots except one
-* If you don't use your virtual machine on a daily basis power it off instead of suspending it.
+* Manage Snapshots: Disable Autoprotect and delete all snapshots except one
+* If you don't use your virtual machine on a daily basis power it off instead of suspending it to save disc space.
 
 
 
