@@ -19,7 +19,7 @@
 * Install latest updates
 * Remove software not needed für classroom lessons (Games, Libre Office, RhythmBox, Videoplayer)
 * VM - Install VMWare Tools - are already installed in Ubuntu 20.04
-* Take first snapshot
+* Take 1st snapshot
 ## Changing KeyBoard Layout to German
 * Activities: Type: Settings - Region&Language - Manage Installed Languages - Install/Remove Languages - Check German - Apply.
 * Move German to top of selection - Apply
@@ -28,7 +28,7 @@
 * Aktivitäten: Type: Einstellungen
 * Datum&Uhrzeit - Deactivate Zeitzone automatisch ermitteln
 * Choose timezone (Zeitzone) Mitteleuropa
-* Take second snapshot
+* Take 2nd snapshot
 ## Lock-Screen inactive
 * Aktivitäten - Einstellungen - Energie - Energie Sparen - Bildschirm abschalten - Nie
 ## Configure Terminal
@@ -38,7 +38,7 @@
 3. Farben: uncheck "Farben von System-Schema verwenden"
 4. Schwarz auf Hellgelb
 5. Farbpalette: Solarisiert
-* Take third snapshot
+* Take 3rd snapshot
 ## Install Webdevelopment Software with installation script
 * Open Terminal
 * `sudo apt install git`
@@ -46,10 +46,11 @@
 * `git clone https://github.com/Digital-Media/fhooe-webdev-desktop.git`
 * `cd fhooe-webdev-desktop`
 * `chmod a+x fhooe-webdev-installation.sh`
-* Take 5th snapshot
+* Take 4th snapshot
 ##
 * `./fhooe-webdev-installation.sh`
 * Script uses steps of [Dokumentation for xrandr](https://axebase.net/blog/2011/07/27/hinzufuegen-einer-aufloesung-ueber-cvt-und-xrandr/) to set Screen Resolution
+* Take 5th snapshot
 ## Install PHPStorm
 * Use Jebbrains Toolbox to install latest Release
 ## Adding to Favorites
@@ -65,6 +66,7 @@
 * Moodle E-Learning Hagenberg
 * PHPMyAdmin
 * "start debug" "stop debug" [Jetbrains BookMarklets](https://www.jetbrains.com/phpstorm/marklets/)
+* Take 6th snapshot
 ### Clean Up
 * Chrome - Settings - Delete Browser History completly and add https-certificate again
 * Follow Steps in (https://thebackroomtech.com/2017/09/11/reduce-size-virtual-machine-disk-vmware-workstation/)
