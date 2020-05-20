@@ -71,6 +71,7 @@
 * Chrome - Settings - Delete Browser History completly and add https-certificate again
 * Follow Steps in (https://thebackroomtech.com/2017/09/11/reduce-size-virtual-machine-disk-vmware-workstation/)
 * delete from /var/log: *.gz, *.0, *.1, *.1.log, ...
+* delete all files and directories from $HOME/Downloads expept folder with install scripts
 * run `history -c; exit;` in Terminal
 * Empty Trash folder
 * shutdown virtual machine
