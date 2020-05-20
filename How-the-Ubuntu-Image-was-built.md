@@ -79,13 +79,6 @@
 * export to OVF and import again to reduce number of disk files.
 * zip directory, upload zip to OneDrive and share link.
 * If you don't use your virtual machine on a daily basis power it off instead of suspending it to save disc space.
-### Use Image in Virtual Box
-* Download ZIP file
-* unzip to Virtual Machines directory
-* Start Virtual Box
-* New Machine - Create with existing VMDK-File - create
-* Start virtual machine
-
 
 
 
