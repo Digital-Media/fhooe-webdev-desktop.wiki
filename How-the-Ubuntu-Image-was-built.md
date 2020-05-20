@@ -45,7 +45,7 @@
 * `cd Downloads`
 * `git clone https://github.com/Digital-Media/fhooe-webdev-desktop.git`
 * `cd fhooe-webdev-desktop`
-* `chmod a+x fhooe-webdev-installation.sh`
+* `chmod a+x *.sh`
 * Take 4th snapshot
 ##
 * `./fhooe-webdev-installation.sh`
