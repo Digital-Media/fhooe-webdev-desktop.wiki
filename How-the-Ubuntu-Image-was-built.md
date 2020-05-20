@@ -49,7 +49,7 @@
 * Take 4th snapshot
 ##
 * `./fhooe-webdev-installation.sh`
-* Script uses steps of [Dokumentation for xrandr](https://axebase.net/blog/2011/07/27/hinzufuegen-einer-aufloesung-ueber-cvt-und-xrandr/) to set Screen Resolution
+* Script uses steps of [Dokumentation for xrandr](https://axebase.net/blog/2011/07/27/hinzufuegen-einer-aufloesung-ueber-cvt-und-xrandr/) to set Screen Resolution to 1920x1080 60 (Optimization for YouTube-Streaming)
 * Take 5th snapshot
 ## Install PHPStorm
 * Use Jebbrains Toolbox to install latest Release
