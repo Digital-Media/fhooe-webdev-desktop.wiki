@@ -1,6 +1,6 @@
 ## Prerequisites
 * [Download VMWare Workstation PRO](https://www.vmware.com/at/products/workstation-pro/workstation-pro-evaluation.html) and install it.
-* [Get a License](fh-ooe.onthehub.com)
+* [Get a free License](fh-ooe.onthehub.com) or [buy one](https://store-us.vmware.com/vmware-workstation-15-5-pro-5222154500.html)
 * [Download Ubuntu Desktop 20.04 (focal fossa)](https://releases.ubuntu.com/20.04/)
 * Start VMWare Workstation PRO: Help - SofwareUpdates - Search for Updates - Install (use enhanced keyboard driver 10 MB)
 * Restart Host if necessary
