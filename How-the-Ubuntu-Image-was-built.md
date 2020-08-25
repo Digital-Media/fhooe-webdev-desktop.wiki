@@ -77,7 +77,8 @@
 * shutdown virtual machine
 * VMWare Workstation PRO Menue: VM - Settings - Harddisk - Defragment and afterwards Compact
 * Manage Snapshots: Disable Autoprotect and delete all snapshots except one
-* export to OVF and import again to reduce number of disk files.
+* export to OVF
+* import: File - open - search for exported OVF.
 * zip directory, upload zip to OneDrive and share link.
 * If you don't use your virtual machine on a daily basis power it off instead of suspending it to save disc space.
 
