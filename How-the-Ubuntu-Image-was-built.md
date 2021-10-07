@@ -1,4 +1,6 @@
 ## Prerequisites
+* See, if Virtualization is activated in BIOS
+* See, if Hyper-V is disabled (Windows -> Settings -> Apps -> Programms and Features -> Turn Windows Features on or off)
 * [Download VMWare Workstation PRO](https://www.vmware.com/at/products/workstation-pro/workstation-pro-evaluation.html) and install it.
 * [Get a free License](fh-ooe.onthehub.com) or [buy one](https://store-us.vmware.com/vmware-workstation-15-5-pro-5222154500.html)
 * [Download Ubuntu Desktop 20.04 (focal fossa)](https://releases.ubuntu.com/20.04/)
